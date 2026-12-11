@@ -95,7 +95,7 @@ main{padding:clamp(16px,3vw,36px) max(3vw,12px) 80px;max-width:1400px;margin:0 a
 <style>
 .ic{width:1em;height:1em;display:inline-block;vertical-align:middle;flex:none;overflow:visible}
 .logo .ic{width:38px;height:38px;animation:bob 3s ease-in-out infinite}.lg .logo .ic{width:66px;height:66px}
-nav button{display:flex;align-items:center;gap:7px}nav .ic{width:24px;height:24px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+nav button{display:flex;align-items:center;gap:7px;flex:none}nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}@media(max-width:980px){nav{order:3;flex-basis:100%}}nav .ic{width:24px;height:24px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
 nav button:hover .ic{transform:rotate(-12deg) scale(1.18)}nav button[aria-current=true] .ic{animation:hop .5s}
 .chips button{display:inline-flex;align-items:center;gap:6px}.chips .ic{width:22px;height:22px}
 .mi{align-items:flex-start;transition:transform .12s,box-shadow .2s}.mi:hover{box-shadow:0 8px 18px #0000001f}.mi:active{transform:scale(.94)}
